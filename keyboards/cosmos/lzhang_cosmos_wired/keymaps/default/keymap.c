@@ -15,10 +15,10 @@ KC_1        ,KC_2        ,KC_3        ,KC_4        ,KC_5        ,               
 KC_Q        ,KC_W        ,KC_E        ,KC_R        ,KC_T        ,                          KC_Y        ,KC_U        ,KC_I        ,KC_O        ,KC_P        ,
 KC_QUOTE    ,KC_A        ,KC_S        ,KC_D        ,KC_F        ,KC_G        ,             KC_H        ,KC_J        ,KC_K        ,KC_L        ,KC_SEMICOLON,KC_QUOTE    ,
 KC_Z        ,KC_X        ,KC_C        ,KC_V        ,KC_B        ,                          KC_N        ,KC_M        ,KC_COMMA    ,KC_DOT      ,KC_SLASH    ,
-             KC_BSPC     ,KC_DEL      ,                                                                 KC_ENT      ,KC_SPC      ,
+             KC_LEFT     ,KC_RIGHT      ,                                                                 KC_UP     ,KC_DOWN      ,
                           KC_LCTL     ,                                                                              KC_RCTL     ,
-             KC_LBRC     ,KC_LEFT     ,KC_RGHT     ,                                                    KC_UP       ,KC_DOWN     ,KC_RBRC     ,
-KC_HOME     ,KC_PGUP     ,                                                                 KC_PGDN     ,KC_END
+             KC_LALT     ,KC_BSPC     ,KC_LSFT     ,                                                    KC_RSFT     ,KC_ENT      ,KC_SPC     ,
+KC_LGUI     ,KC_END     ,                                                                 KC_PGUP     ,KC_PGDN
 ),
 };
 
